@@ -1,4 +1,4 @@
-# Handy (Fork) — Tema azul + transcrição cloud NVIDIA (PT-BR)
+# Handy_IA_Trancricao_PC — Handy (fork): transcrição de voz para texto no PC, tema azul + cloud NVIDIA (PT-BR)
 
 Este repositório contém uma versão personalizada do **[Handy](https://github.com/cjpais/Handy)** (projeto original de [cjpais](https://github.com/cjpais)), um aplicativo desktop **gratuito, open source e extensível** de **fala para texto (speech-to-text)**.
 
@@ -14,7 +14,7 @@ Este repositório contém uma versão personalizada do **[Handy](https://github.
 - **Botões Verificar / Aplicar** para o modelo cloud; modelo aplicado é refletido como ativo na lista de modelos.
 - **Ferramentas de teste rápido** (sem buildar): `teste_rapido.py`, `teste_mic.py` (+ `.bat`), `riva_asr.py`.
 
-> **Privacidade das credenciais:** chaves de API e function-id **nunca** são committed. Elas ficam apenas em `.env` (local, no `.gitignore`) e nas configurações locais do app (`settings_store.json`). O repositório é privado.
+> **Privacidade das credenciais:** chaves de API e function-id **nunca** são committed. Elas ficam apenas em `.env` (local, no `.gitignore`) e nas configurações locais do app (`settings_store.json`). Este repositório é público: nunca commite chaves, `.env` ou configurações locais.
 
 ---
 
